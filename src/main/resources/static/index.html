@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AetherKeep — Tactical Tower Defense</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-glyph">◆</div>
+        <div>
+          <h1>AetherKeep</h1>
+          <span class="subtitle" id="mapSubtitle">Java Tactical Defense Engine</span>
+        </div>
+      </div>
+
+      <div class="stats-bar">
+        <div class="stat"><span class="label">GOLD</span><strong class="gold" id="statGold">340</strong></div>
+        <div class="stat"><span class="label">NEXUS</span><strong class="lives" id="statLives">20</strong></div>
+        <div class="stat"><span class="label">WAVE</span><strong id="statWave">0 / 15</strong></div>
+        <div class="stat"><span class="label">SCORE</span><strong class="score" id="statScore">0</strong></div>
+      </div>
+
+      <div class="actions-bar">
+        <select id="mapSelect" class="control-select" title="Select arena">
+          <option value="citadel-ridge">Citadel Ridge</option>
+          <option value="twin-conduits">Twin Conduits</option>
+          <option value="fractured-spire">Fractured Spire</option>
+          <option value="procedural">Procedural Sector</option>
+        </select>
+        <button id="btnNew" class="btn ghost">New</button>
+        <button id="btnPause" class="btn ghost">Pause</button>
+        <button id="btnSpeed" class="btn ghost">1x</button>
+        <button id="btnMute" class="btn ghost" title="Toggle Audio">🔊</button>
+        <button id="btnWave" class="btn primary">Start Wave</button>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="canvas-stage">
+        <canvas id="gameCanvas" width="960" height="576"></canvas>
+        <div class="status-toast" id="statusMessage">Connecting to AetherKeep engine...</div>
+        <div class="overlay-banner hidden" id="endBanner">
+          <h2 id="endTitle">VICTORY</h2>
+          <p id="endSummary">AetherKeep secured.</p>
+          <button id="btnPlayAgain" class="btn primary">Play Again</button>
+        </div>
+      </section>
+
+      <aside class="sidebar">
+        <div class="panel">
+          <h3>Build Arsenal</h3>
+          <div class="tower-palette" id="towerPalette"></div>
+        </div>
+
+        <div class="panel" id="inspectorPanel">
+          <h3>Tower Inspector</h3>
+          <div id="inspectorBody" class="inspector-empty">
+            Click a deployed tower to inspect, upgrade, change targeting, or salvage.
+          </div>
+        </div>
+
+        <div class="panel legend">
+          <h3>Aether Grid</h3>
+          <div class="legend-row"><span class="dot crystal"></span> Crystal / Nexus Power Node</div>
+          <div class="legend-row"><span class="dot spawn"></span> Enemy Rift Portal</div>
+          <div class="legend-row"><span class="dot relay"></span> Relay Extends 100% Fire Rate</div>
+          <div class="legend-row"><span class="dot path"></span> Live A* Enemy Route</div>
+        </div>
+      </aside>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>

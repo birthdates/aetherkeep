@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680">
+  <defs>
+    <radialGradient id="bg" cx="25%" cy="0%" r="85%">
+      <stop offset="0%" stop-color="#0f1c38"/>
+      <stop offset="100%" stop-color="#060a12"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <radialGradient id="crystalGlow">
+      <stop offset="0%" stop-color="#6ee7b7"/>
+      <stop offset="60%" stop-color="#34d399" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="spawnGlow">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nexusGlow">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="680" rx="18" fill="url(#bg)"/>
+
+  <!-- Top bar -->
+  <rect x="24" y="20" width="1152" height="66" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <rect x="42" y="34" width="38" height="38" rx="10" fill="url(#accent)"/>
+  <text x="61" y="60" font-family="system-ui,sans-serif" font-size="22" fill="#fff" text-anchor="middle">◆</text>
+  <text x="94" y="51" font-family="system-ui,sans-serif" font-size="18" font-weight="700" fill="#e2e8f0">AetherKeep</text>
+  <text x="94" y="68" font-family="system-ui,sans-serif" font-size="11" fill="#94a3b8">Citadel Ridge — Dual-portal canyon with central crystal ridge</text>
+
+  <g font-family="system-ui,sans-serif" text-anchor="middle">
+    <text x="450" y="45" font-size="10" fill="#94a3b8" letter-spacing="1">GOLD</text>
+    <text x="450" y="66" font-size="18" font-weight="700" fill="#fbbf24">260</text>
+    <text x="530" y="45" font-size="10" fill="#94a3b8" letter-spacing="1">NEXUS</text>
+    <text x="530" y="66" font-size="18" font-weight="700" fill="#fb7185">20</text>
+    <text x="615" y="45" font-size="10" fill="#94a3b8" letter-spacing="1">WAVE</text>
+    <text x="615" y="66" font-size="18" font-weight="700" fill="#e2e8f0">3 / 15</text>
+    <text x="705" y="45" font-size="10" fill="#94a3b8" letter-spacing="1">SCORE</text>
+    <text x="705" y="66" font-size="18" font-weight="700" fill="#34d399">4,820</text>
+  </g>
+
+  <rect x="860" y="36" width="128" height="34" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="924" y="58" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#e2e8f0" text-anchor="middle">Citadel Ridge ▾</text>
+  <rect x="1000" y="36" width="60" height="34" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="1030" y="58" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#e2e8f0" text-anchor="middle">2x</text>
+  <rect x="1072" y="36" width="88" height="34" rx="8" fill="url(#accent)"/>
+  <text x="1116" y="58" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">Start Wave</text>
+
+  <!-- Main canvas area -->
+  <rect x="24" y="102" width="860" height="552" rx="14" fill="#060a12" stroke="#334155"/>
+
+  <!-- Subtle tactical grid -->
+  <g stroke="#1e293b" stroke-width="1" opacity="0.65">
+    <path d="M67 102 V654 M110 102 V654 M153 102 V654 M196 102 V654 M239 102 V654 M282 102 V654 M325 102 V654 M368 102 V654 M411 102 V654 M454 102 V654 M497 102 V654 M540 102 V654 M583 102 V654 M626 102 V654 M669 102 V654 M712 102 V654 M755 102 V654 M798 102 V654 M841 102 V654"/>
+    <path d="M24 148 H884 M24 194 H884 M24 240 H884 M24 286 H884 M24 332 H884 M24 378 H884 M24 424 H884 M24 470 H884 M24 516 H884 M24 562 H884 M24 608 H884"/>
+  </g>
+
+  <!-- Walls -->
+  <g fill="#162033" stroke="#24344d" stroke-width="1.5">
+    <rect x="240" y="148" width="42" height="184" rx="4"/>
+    <rect x="498" y="194" width="212" height="44" rx="4"/>
+    <rect x="326" y="332" width="128" height="44" rx="4"/>
+    <rect x="584" y="332" width="42" height="182" rx="4"/>
+    <rect x="240" y="424" width="170" height="44" rx="4"/>
+  </g>
+
+  <!-- A* enemy routes -->
+  <path d="M88 171 L174 171 L174 309 L290 309 L290 401 L475 401 L475 309 L690 309 L690 355 L818 355" fill="none" stroke="#38bdf8" stroke-width="3" stroke-dasharray="9 8" opacity="0.45"/>
+  <path d="M88 585 L430 585 L430 493 L540 493 L540 309 L690 309 L690 355 L818 355" fill="none" stroke="#38bdf8" stroke-width="3" stroke-dasharray="9 8" opacity="0.45"/>
+
+  <!-- Aether conduit links -->
+  <g stroke="#34d399" stroke-width="2" opacity="0.6">
+    <line x1="389" y1="217" x2="303" y2="309"/>
+    <line x1="389" y1="217" x2="432" y2="309"/>
+    <line x1="389" y1="447" x2="432" y2="309"/>
+    <line x1="389" y1="447" x2="518" y2="401"/>
+    <line x1="561" y1="585" x2="518" y2="401"/>
+    <line x1="818" y1="355" x2="690" y2="355"/>
+  </g>
+
+  <!-- Power Crystals -->
+  <g>
+    <circle cx="389" cy="217" r="34" fill="url(#crystalGlow)"/>
+    <polygon points="389,203 401,217 389,231 377,217" fill="#34d399"/>
+    <circle cx="131" cy="493" r="34" fill="url(#crystalGlow)"/>
+    <polygon points="131,479 143,493 131,507 119,493" fill="#34d399"/>
+    <circle cx="561" cy="585" r="34" fill="url(#crystalGlow)"/>
+    <polygon points="561,571 573,585 561,599 549,585" fill="#34d399"/>
+  </g>
+
+  <!-- Spawns & Nexus -->
+  <circle cx="88" cy="171" r="32" fill="url(#spawnGlow)"/>
+  <circle cx="88" cy="171" r="14" fill="none" stroke="#fda4af" stroke-width="2.5"/>
+  <circle cx="88" cy="585" r="32" fill="url(#spawnGlow)"/>
+  <circle cx="88" cy="585" r="14" fill="none" stroke="#fda4af" stroke-width="2.5"/>
+
+  <circle cx="818" cy="355" r="42" fill="url(#nexusGlow)"/>
+  <circle cx="818" cy="355" r="16" fill="#38bdf8" stroke="#e0f2fe" stroke-width="2.5"/>
+
+  <!-- Towers -->
+  <g>
+    <rect x="285" y="291" width="36" height="36" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2.5"/>
+    <circle cx="303" cy="309" r="9" fill="#38bdf8"/>
+    <rect x="414" y="291" width="36" height="36" rx="8" fill="#1e293b" stroke="#67e8f9" stroke-width="2.5"/>
+    <circle cx="432" cy="309" r="9" fill="#67e8f9"/>
+    <rect x="500" y="383" width="36" height="36" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="2.5"/>
+    <circle cx="518" cy="401" r="9" fill="#c084fc"/>
+    <rect x="672" y="337" width="36" height="36" rx="8" fill="#1e293b" stroke="#fb923c" stroke-width="2.5"/>
+    <circle cx="690" cy="355" r="9" fill="#fb923c"/>
+    <rect x="371" y="429" width="36" height="36" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="2.5"/>
+    <circle cx="389" cy="447" r="9" fill="#34d399"/>
+  </g>
+
+  <!-- Arc lightning & projectiles -->
+  <path d="M518 401 L472 325 L395 312 L348 309" fill="none" stroke="#c084fc" stroke-width="3" opacity="0.9"/>
+  <circle cx="362" cy="309" r="4.5" fill="#38bdf8"/>
+  <circle cx="610" cy="322" r="5.5" fill="#fb923c"/>
+
+  <!-- Enemies -->
+  <g>
+    <circle cx="242" cy="309" r="10" fill="#f472b6"/>
+    <circle cx="348" cy="309" r="11" fill="#67e8f9"/>
+    <circle cx="395" cy="312" r="13" fill="#f87171"/>
+    <circle cx="472" cy="325" r="15" fill="#a78bfa"/>
+    <circle cx="290" cy="585" r="9" fill="#fbbf24"/>
+    <circle cx="340" cy="585" r="10" fill="#f472b6"/>
+  </g>
+
+  <!-- Sidebar -->
+  <rect x="900" y="102" width="276" height="552" rx="14" fill="#0f172a" stroke="#334155"/>
+  <text x="920" y="132" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#94a3b8" letter-spacing="1">BUILD ARSENAL</text>
+
+  <g font-family="system-ui,sans-serif">
+    <rect x="916" y="148" width="244" height="54" rx="10" fill="#0c2a42" stroke="#38bdf8" stroke-width="1.5"/>
+    <circle cx="934" cy="175" r="6" fill="#38bdf8"/>
+    <text x="950" y="170" font-size="13" font-weight="700" fill="#e2e8f0">Pulse Turret</text>
+    <text x="950" y="187" font-size="10" fill="#94a3b8">Fast kinetic bolt turret</text>
+    <text x="1144" y="179" font-size="13" font-weight="700" fill="#fbbf24" text-anchor="end">55g</text>
+
+    <rect x="916" y="212" width="244" height="54" rx="10" fill="#1e293b" stroke="#334155"/>
+    <circle cx="934" cy="239" r="6" fill="#67e8f9"/>
+    <text x="950" y="234" font-size="13" font-weight="700" fill="#e2e8f0">Cryo Spire</text>
+    <text x="950" y="251" font-size="10" fill="#94a3b8">Slows enemies in frost beam</text>
+    <text x="1144" y="243" font-size="13" font-weight="700" fill="#fbbf24" text-anchor="end">75g</text>
+
+    <rect x="916" y="276" width="244" height="54" rx="10" fill="#1e293b" stroke="#334155"/>
+    <circle cx="934" cy="303" r="6" fill="#c084fc"/>
+    <text x="950" y="298" font-size="13" font-weight="700" fill="#e2e8f0">Arc Tesla</text>
+    <text x="950" y="315" font-size="10" fill="#94a3b8">Chains lightning to 3 targets</text>
+    <text x="1144" y="307" font-size="13" font-weight="700" fill="#fbbf24" text-anchor="end">110g</text>
+
+    <rect x="916" y="340" width="244" height="54" rx="10" fill="#1e293b" stroke="#334155"/>
+    <circle cx="934" cy="367" r="6" fill="#fb923c"/>
+    <text x="950" y="362" font-size="13" font-weight="700" fill="#e2e8f0">Mortar Battery</text>
+    <text x="950" y="379" font-size="10" fill="#94a3b8">Heavy long-range splash shell</text>
+    <text x="1144" y="371" font-size="13" font-weight="700" fill="#fbbf24" text-anchor="end">130g</text>
+
+    <rect x="916" y="404" width="244" height="54" rx="10" fill="#1e293b" stroke="#334155"/>
+    <circle cx="934" cy="431" r="6" fill="#34d399"/>
+    <text x="950" y="426" font-size="13" font-weight="700" fill="#e2e8f0">Aether Relay</text>
+    <text x="950" y="443" font-size="10" fill="#94a3b8">Extends Aether power network</text>
+    <text x="1144" y="435" font-size="13" font-weight="700" fill="#fbbf24" text-anchor="end">45g</text>
+  </g>
+
+  <text x="920" y="498" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#94a3b8" letter-spacing="1">AETHER GRID STATUS</text>
+  <rect x="916" y="512" width="244" height="122" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="932" y="538" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#34d399">● All 5 Towers Online (100%)</text>
+  <text x="932" y="562" font-family="system-ui,sans-serif" font-size="11" fill="#cbd5e1">Pathfinder: Dynamic A* Active</text>
+  <text x="932" y="584" font-family="system-ui,sans-serif" font-size="11" fill="#cbd5e1">Engine: Java 21 Fixed-Timestep</text>
+  <text x="932" y="606" font-family="system-ui,sans-serif" font-size="11" fill="#cbd5e1">License: GNU GPL v3.0</text>
+</svg>

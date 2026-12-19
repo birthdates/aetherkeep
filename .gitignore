@@ -1,0 +1,28 @@
+# Compiled Java output
+out/
+target/
+build/
+bin/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# IDE & editor files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary / scratch files
+*.tmp
+*.swp
+*~
+ARCHITECTURE.md
